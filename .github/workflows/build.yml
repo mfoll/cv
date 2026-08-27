@@ -53,6 +53,7 @@ jobs:
       - name: Compile the PDF
         run: |
           make
+          make check-pages
           mkdir output
           cp *.pdf output/
 
