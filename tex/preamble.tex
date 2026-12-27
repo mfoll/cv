@@ -11,7 +11,7 @@
 \newcommand{\Mesenior}{\underline{\LastName\ \Initials}\textsuperscript{\#}}  % Last/co-last/corresponding author
 \newcommand{\Mefirstsenior}{\underline{\LastName\ \Initials}\textsuperscript{*\#}}  % Both roles
 \newcommand{\Email}{follm@iarc.who.int}
-\newcommand{\PersonalWebsite}{www.rarecancersgenomics.com}
+\newcommand{\PersonalWebsite}{mfoll.github.io}
 \newcommand{\LabWebsite}{www.iarc.who.int/teams-ccg/}
 \newcommand{\ORCID}{0000-0001-9006-8436}
 \newcommand{\GitHubProfile}{mfoll}
@@ -126,14 +126,14 @@
 \newcommand{\TablePad}{\vspace{-0.2cm}}
 \NewEnviron{EntriesTableDuration}{
 \TablePad
-\begin{tabularx}{\textwidth}{@{}p{0.10\textwidth}@{\hspace{0.02\textwidth}}p{0.88\textwidth}@{}}
+\begin{tabularx}{\textwidth}{@{}p{0.105\textwidth}@{\hspace{0.015\textwidth}}p{0.88\textwidth}@{}}
   \BODY
 \end{tabularx}
 \TablePad
 }
 \NewEnviron{EntriesTableYear}{
 \TablePad
-\begin{tabularx}{\textwidth}{@{}p{0.05\textwidth}@{\hspace{0.01\textwidth}}p{0.94\textwidth}@{}}
+\begin{tabularx}{\textwidth}{@{}p{0.063\textwidth}@{\hspace{0.01\textwidth}}p{0.927\textwidth}@{}}
   \BODY
 \end{tabularx}
 \TablePad
@@ -158,7 +158,7 @@
 \newcommand{\CitationsGold}[1]{%
   \includegraphics[height=\fontcharht\font`\B]{icon-hot-highly-papers_gold.png} #1 citations%
 }
-\newcommand{\OpenAccess}{\includegraphics[height=\fontcharht\font`\B]{OpenAccess.png}}
+\newcommand{\OpenAccess}{\ifhmode\unskip\nobreak\hspace{0.25em}\fi\includegraphics[height=\fontcharht\font`\B]{OpenAccess.png}}
 
 % Define command to insert month name and year as date
 \newdateformat{monthyear}{\monthname[\THEMONTH], \THEYEAR}
